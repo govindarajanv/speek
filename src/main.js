@@ -64,7 +64,7 @@ const el = {
 };
 
 // Set App Version
-const APP_VERSION = 'v1.1.0';
+const APP_VERSION = 'v1.1.1';
 if (el.versionBadge) el.versionBadge.textContent = APP_VERSION;
 if (el.footerVersionBadge) el.footerVersionBadge.textContent = APP_VERSION;
 

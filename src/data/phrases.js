@@ -2022,6 +2022,18 @@ export const PHRASES = [
     "level": "Intermediate"
   },
   {
+    "id": "10-phrases-for-telephone-calls-19a",
+    "phrase": "I’m doing cold calling today to reach new customers.",
+    "meaning": "Describes the practice of cold calling — contacting potential customers who haven’t expressed interest yet.",
+    "context": "Intermediate level · Talking about cold calling",
+    "formality": "neutral",
+    "audioText": "I’m doing cold calling today to reach new customers.",
+    "situationId": "10-phrases-for-telephone-calls",
+    "situation": "10 Phrases for Telephone Calls",
+    "category": "Work & Professional",
+    "level": "Intermediate"
+  },
+  {
     "id": "10-phrases-for-telephone-calls-20",
     "phrase": "May I ask who’s calling?",
     "meaning": "Receptionist or gatekeeper asking for the caller’s details before transferring.",
