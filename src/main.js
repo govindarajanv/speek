@@ -22,6 +22,8 @@ const flashcards = new FlashcardDeck({ phrases: engine.phrases });
 const el = {
   versionBadge: document.getElementById('app-version-badge'),
   footerVersionBadge: document.getElementById('footer-version-badge'),
+  statTotalSituations: document.getElementById('stat-total-situations'),
+  statTotalPhrases: document.getElementById('stat-total-phrases'),
   categoryTabs: document.getElementById('category-tabs'),
   situationsContainer: document.getElementById('situations-container'),
   searchInput: document.getElementById('search-input'),
@@ -64,7 +66,7 @@ const el = {
 };
 
 // Set App Version
-const APP_VERSION = 'v1.1.1';
+const APP_VERSION = 'v1.2.0';
 if (el.versionBadge) el.versionBadge.textContent = APP_VERSION;
 if (el.footerVersionBadge) el.footerVersionBadge.textContent = APP_VERSION;
 
@@ -457,6 +459,15 @@ function updateBookmarksBadge() {
   }
 }
 
+function renderLibraryStats() {
+  if (el.statTotalSituations) {
+    el.statTotalSituations.textContent = engine.situations.length;
+  }
+  if (el.statTotalPhrases) {
+    el.statTotalPhrases.textContent = engine.phrases.length;
+  }
+}
+
 // Flashcards Controller
 function syncPracticeCardFilter() {
   if (!el.fcSituationSelect) return;
@@ -713,3 +724,4 @@ renderCategoryTabs();
 renderSituations();
 syncPracticeCardFilter();
 updateBookmarksBadge();
+renderLibraryStats();
